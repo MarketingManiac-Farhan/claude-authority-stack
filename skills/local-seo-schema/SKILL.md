@@ -5,7 +5,7 @@ description: Local SEO strategy, Google Business Profile optimization, structure
 
 # Local SEO & Schema Markup
 
-Methodologies applied: entity stacking (Casey Keith, Koray Tugberk Gubur, Andrew Ansley), topical authority via cluster content, GBP optimization (categories, service areas, Q&A, posts, photo cadence).
+Methodologies applied: entity stacking (Casey Keith, Koray Tugberk Gubur, Andrew Ansley), topical authority via cluster content, GBP optimization (categories, service areas, posts, photo cadence).
 
 ## Step 0: Route the Request
 
