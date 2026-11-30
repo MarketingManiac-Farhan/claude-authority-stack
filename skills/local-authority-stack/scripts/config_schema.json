@@ -1,1 +1,29 @@
-placeholder, replaced by upload
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Local authority stack client config",
+  "description": "NAP is never guessed. If a required field is unknown, ask the client. Optional fields can stay empty and the operator fills them later.",
+  "type": "object",
+  "required": ["business_name", "address", "phone", "website", "category", "keywords"],
+  "properties": {
+    "business_name": {"type": "string", "description": "Exactly as on the GBP, character for character"},
+    "address": {"type": "string", "description": "Full street address as on the GBP. For a hidden-address service-area business, still record it here but never publish it"},
+    "phone": {"type": "string"},
+    "secondary_phone": {"type": "string"},
+    "website": {"type": "string", "format": "uri"},
+    "email": {"type": "string"},
+    "category": {"type": "string", "description": "Primary GBP category"},
+    "country": {"type": "string", "description": "US, UK, CA or AU; decides which country citation lists are added"},
+    "city": {"type": "string"},
+    "service_area": {"type": "string"},
+    "hours": {"type": "string"},
+    "gbp_url": {"type": "string"},
+    "gbp_cid": {"type": "string"},
+    "latitude": {"type": "number", "description": "Confirmed coordinates only; used for image geotagging"},
+    "longitude": {"type": "number"},
+    "payment_methods": {"type": "array", "items": {"type": "string"}},
+    "socials": {"type": "object", "additionalProperties": {"type": "string"}},
+    "description": {"type": "string", "description": "Natural, keyword-rich business description (5 to 8 keywords woven in)"},
+    "keywords": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "keyword_targets": {"type": "object", "additionalProperties": {"type": "string"}, "description": "Optional keyword -> money page URL map"}
+  }
+}

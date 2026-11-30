@@ -1,0 +1,384 @@
+{
+ "verified": "2026-11-30",
+ "method": "each homepage loaded in a real browser on the verified date",
+ "categories": [
+  {
+   "name": "Citations: core (all countries)",
+   "note": "Submit to every one that serves the client's country. GBP, Bing Places and Apple Business Connect first: they feed maps.",
+   "platforms": [
+    {
+     "name": "Google Business Profile",
+     "url": "https://business.google.com"
+    },
+    {
+     "name": "Bing Places for Business",
+     "url": "https://www.bingplaces.com"
+    },
+    {
+     "name": "Apple Business Connect",
+     "url": "https://businessconnect.apple.com"
+    },
+    {
+     "name": "Yelp for Business",
+     "url": "https://biz.yelp.com"
+    },
+    {
+     "name": "Facebook Page",
+     "url": "https://www.facebook.com/pages/create"
+    },
+    {
+     "name": "Foursquare for Business",
+     "url": "https://foursquare.com/business"
+    },
+    {
+     "name": "Nextdoor for Business",
+     "url": "https://business.nextdoor.com"
+    },
+    {
+     "name": "Hotfrog",
+     "url": "https://www.hotfrog.com"
+    },
+    {
+     "name": "Cylex",
+     "url": "https://www.cylex.net"
+    },
+    {
+     "name": "Brownbook",
+     "url": "https://www.brownbook.net"
+    },
+    {
+     "name": "Waze (ads location)",
+     "url": "https://www.waze.com/business"
+    }
+   ]
+  },
+  {
+   "name": "Citations: United States",
+   "note": "US clients only. Data Axle is a data aggregator that pushes listings onward; it is a paid or claim-based route, check the current offer.",
+   "platforms": [
+    {
+     "name": "Better Business Bureau",
+     "url": "https://www.bbb.org"
+    },
+    {
+     "name": "Yellow Pages (US)",
+     "url": "https://www.yellowpages.com"
+    },
+    {
+     "name": "Manta",
+     "url": "https://www.manta.com"
+    },
+    {
+     "name": "ChamberofCommerce.com",
+     "url": "https://www.chamberofcommerce.com"
+    },
+    {
+     "name": "Angi",
+     "url": "https://www.angi.com"
+    },
+    {
+     "name": "Thumbtack",
+     "url": "https://www.thumbtack.com"
+    },
+    {
+     "name": "Alignable",
+     "url": "https://www.alignable.com"
+    },
+    {
+     "name": "EZlocal",
+     "url": "https://www.ezlocal.com"
+    },
+    {
+     "name": "MerchantCircle",
+     "url": "https://www.merchantcircle.com"
+    },
+    {
+     "name": "Data Axle (aggregator)",
+     "url": "https://www.data-axle.com"
+    }
+   ]
+  },
+  {
+   "name": "Citations: United Kingdom",
+   "note": "UK clients only.",
+   "platforms": [
+    {
+     "name": "Yell",
+     "url": "https://www.yell.com"
+    },
+    {
+     "name": "Thomson Local",
+     "url": "https://www.thomsonlocal.com"
+    },
+    {
+     "name": "FreeIndex",
+     "url": "https://www.freeindex.co.uk"
+    },
+    {
+     "name": "Scoot",
+     "url": "https://www.scoot.co.uk"
+    },
+    {
+     "name": "Cylex UK",
+     "url": "https://www.cylex-uk.co.uk"
+    }
+   ]
+  },
+  {
+   "name": "Citations: Canada",
+   "note": "Canadian clients only. HomeStars is home-services focused.",
+   "platforms": [
+    {
+     "name": "YellowPages.ca",
+     "url": "https://www.yellowpages.ca"
+    },
+    {
+     "name": "Canada411",
+     "url": "https://www.canada411.ca"
+    },
+    {
+     "name": "HomeStars",
+     "url": "https://homestars.com"
+    },
+    {
+     "name": "BBB Canada",
+     "url": "https://www.bbb.org/ca"
+    }
+   ]
+  },
+  {
+   "name": "Citations: Australia",
+   "note": "Australian clients only.",
+   "platforms": [
+    {
+     "name": "True Local",
+     "url": "https://www.truelocal.com.au"
+    },
+    {
+     "name": "Yellow Pages AU",
+     "url": "https://www.yellowpages.com.au"
+    },
+    {
+     "name": "StartLocal",
+     "url": "https://www.startlocal.com.au"
+    },
+    {
+     "name": "Hotfrog AU",
+     "url": "https://www.hotfrog.com.au"
+    }
+   ]
+  },
+  {
+   "name": "Social profiles",
+   "note": "The GBP social fields (Facebook, Instagram, LinkedIn, Pinterest, TikTok, X, YouTube at the time of writing) come first. Threads, Bluesky, Tumblr, Flickr and Imgur are optional extras.",
+   "platforms": [
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com"
+    },
+    {
+     "name": "LinkedIn Company Page",
+     "url": "https://www.linkedin.com"
+    },
+    {
+     "name": "Pinterest Business",
+     "url": "https://business.pinterest.com"
+    },
+    {
+     "name": "TikTok",
+     "url": "https://www.tiktok.com"
+    },
+    {
+     "name": "X",
+     "url": "https://x.com"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com"
+    },
+    {
+     "name": "Threads",
+     "url": "https://www.threads.net"
+    },
+    {
+     "name": "Bluesky",
+     "url": "https://bsky.app"
+    },
+    {
+     "name": "Tumblr",
+     "url": "https://www.tumblr.com"
+    },
+    {
+     "name": "Flickr",
+     "url": "https://www.flickr.com"
+    },
+    {
+     "name": "Imgur",
+     "url": "https://imgur.com"
+    }
+   ]
+  },
+  {
+   "name": "Bio links",
+   "note": "One profile per platform, pointing to the money pages.",
+   "platforms": [
+    {
+     "name": "Linktree",
+     "url": "https://linktr.ee"
+    },
+    {
+     "name": "Beacons",
+     "url": "https://beacons.ai"
+    },
+    {
+     "name": "Bio.link",
+     "url": "https://bio.link"
+    },
+    {
+     "name": "Carrd",
+     "url": "https://carrd.co"
+    },
+    {
+     "name": "about.me",
+     "url": "https://about.me"
+    }
+   ]
+  },
+  {
+   "name": "PDF and Web 2.0",
+   "note": "One keyword article per platform, one contextual link back to a money page.",
+   "platforms": [
+    {
+     "name": "Issuu",
+     "url": "https://issuu.com"
+    },
+    {
+     "name": "Scribd",
+     "url": "https://www.scribd.com"
+    },
+    {
+     "name": "SlideShare",
+     "url": "https://www.slideshare.net"
+    },
+    {
+     "name": "Calameo",
+     "url": "https://www.calameo.com"
+    },
+    {
+     "name": "Yumpu",
+     "url": "https://www.yumpu.com"
+    },
+    {
+     "name": "Medium",
+     "url": "https://medium.com"
+    },
+    {
+     "name": "Blogger",
+     "url": "https://www.blogger.com"
+    },
+    {
+     "name": "WordPress.com",
+     "url": "https://wordpress.com"
+    },
+    {
+     "name": "Substack",
+     "url": "https://substack.com"
+    },
+    {
+     "name": "Weebly",
+     "url": "https://www.weebly.com"
+    },
+    {
+     "name": "Wix",
+     "url": "https://www.wix.com"
+    }
+   ]
+  },
+  {
+   "name": "Audio and video",
+   "note": "Brand channel plus keyword videos or audio versions of the keyword articles.",
+   "platforms": [
+    {
+     "name": "Vimeo",
+     "url": "https://vimeo.com"
+    },
+    {
+     "name": "Dailymotion",
+     "url": "https://www.dailymotion.com"
+    },
+    {
+     "name": "SoundCloud",
+     "url": "https://soundcloud.com"
+    },
+    {
+     "name": "Podbean",
+     "url": "https://www.podbean.com"
+    },
+    {
+     "name": "Spotify for Creators",
+     "url": "https://creators.spotify.com"
+    },
+    {
+     "name": "Mixcloud",
+     "url": "https://www.mixcloud.com"
+    }
+   ]
+  },
+  {
+   "name": "Image hosting",
+   "note": "Public gallery for the keyword-named, geotagged images.",
+   "platforms": [
+    {
+     "name": "Postimages",
+     "url": "https://postimages.org"
+    }
+   ]
+  },
+  {
+   "name": "Review platforms",
+   "note": "Pick 1 or 2 that rank for the niche and country. Claim Yelp but never ask customers for Yelp reviews (Yelp's policy forbids soliciting them).",
+   "platforms": [
+    {
+     "name": "Trustpilot",
+     "url": "https://www.trustpilot.com"
+    },
+    {
+     "name": "Sitejabber",
+     "url": "https://www.sitejabber.com"
+    },
+    {
+     "name": "TripAdvisor",
+     "url": "https://www.tripadvisor.com"
+    }
+   ]
+  },
+  {
+   "name": "Cloud stacking tool",
+   "note": "High risk, off by default: mass-produced cloud pages can breach Google's scaled content abuse and link spam policies. Not recommended or affiliated.",
+   "platforms": [
+    {
+     "name": "YACSS",
+     "url": "https://yacss.com"
+    }
+   ]
+  },
+  {
+   "name": "Indexing",
+   "note": "Submit live URLs. IndexNow is supported by Bing and other engines; Google uses Search Console.",
+   "platforms": [
+    {
+     "name": "Google Search Console",
+     "url": "https://search.google.com/search-console"
+    },
+    {
+     "name": "Bing Webmaster Tools",
+     "url": "https://www.bing.com/webmasters"
+    },
+    {
+     "name": "IndexNow",
+     "url": "https://www.indexnow.org"
+    }
+   ]
+  }
+ ]
+}
