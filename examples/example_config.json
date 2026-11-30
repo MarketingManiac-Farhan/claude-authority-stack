@@ -1,0 +1,17 @@
+{
+  "business_name": "Harbourline Plumbing Co.",
+  "address": "120 Example Street, Halifax, NS B3H 0A1, Canada",
+  "phone": "+1 902-555-0142",
+  "website": "https://harbourline-plumbing.example",
+  "email": "hello@harbourline-plumbing.example",
+  "category": "Plumber",
+  "country": "CA",
+  "city": "Halifax",
+  "service_area": "Halifax, Dartmouth, Bedford",
+  "hours": "Mon-Fri 8:00-18:00, Sat 9:00-14:00",
+  "latitude": 44.6488,
+  "longitude": -63.5752,
+  "description": "Harbourline Plumbing Co. is a licensed Halifax plumber handling emergency plumbing, drain cleaning, water heater installation and leak repair across Halifax, Dartmouth and Bedford.",
+  "keywords": ["emergency plumber halifax", "drain cleaning halifax", "water heater installation halifax", "leak repair dartmouth"],
+  "keyword_targets": {"emergency plumber halifax": "https://harbourline-plumbing.example/emergency"}
+}

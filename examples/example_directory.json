@@ -1,0 +1,18 @@
+{
+  "categories": [
+    {"name": "Entity Directories", "targets": [
+      {"site": "LinkedIn Company Page", "url": "https://www.linkedin.com", "relevance": "Company record and founder credential anchor", "dofollow": "no", "cost": "Free", "notes": "None meaningful", "priority": "Do now", "verified_live": true, "verified_on": "2026-11-30"}]},
+    {"name": "Review Platforms", "targets": [
+      {"site": "Trustpilot", "url": "https://www.trustpilot.com", "relevance": "Ranks for brand + reviews searches in US ecommerce", "dofollow": "not verified", "cost": "Free tier", "notes": "Use Trustpilot's own invite flow; no incentives", "priority": "After first 20 orders", "verified_live": true, "verified_on": "2026-11-30"},
+      {"site": "Sitejabber", "url": "https://www.sitejabber.com", "relevance": "Second review source for online stores", "dofollow": "not verified", "cost": "Free tier", "notes": "", "priority": "Later", "verified_live": true, "verified_on": "2026-11-30"}]},
+    {"name": "Syndication", "targets": [
+      {"site": "Medium", "url": "https://medium.com", "relevance": "Republish brewing guides with a canonical link to the original", "dofollow": "no", "cost": "Free", "notes": "Set the canonical URL when importing", "target_page": "/blogs/guides", "priority": "Do now", "verified_live": true, "verified_on": "2026-11-30"},
+      {"site": "Pinterest Business", "url": "https://business.pinterest.com", "relevance": "Tea and recipe searches are visual; product pins feed the catalog", "dofollow": "no", "cost": "Free", "notes": "", "target_page": "/collections/subscriptions", "priority": "Do now", "verified_live": true, "verified_on": "2026-11-30"}]}
+  ],
+  "rejected": [
+    {"site": "(any web directory selling 'permanent dofollow listings' for a fee)", "reason": "Paid link scheme with no real audience; devaluation risk under link-spam rules", "category": "Link farm"}
+  ],
+  "content_assets": [
+    {"asset": "How to brew oolong: tested ratios", "type": "Guide", "target": "/collections/green-tea", "notes": "Supports the Medium syndication row"}
+  ]
+}

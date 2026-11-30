@@ -1,0 +1,14 @@
+{
+  "brand": "Fernwood Tea Co.",
+  "website": "https://fernwood-tea.example",
+  "business_model": "ecommerce (Shopify); secondary: brewing-guide publisher",
+  "niche": "Loose-leaf tea subscriptions for home brewers",
+  "market": "United States and Canada, English",
+  "constraints": "Launched this year; few reviews. Rules out paid review programmes for now.",
+  "differentiator": "Every tea ships with the farm, harvest date and a tested brewing card",
+  "entity_anchor": "The founder as tea taster and writer, not an address",
+  "money_pages": ["/collections/subscriptions", "/collections/green-tea", "/products/starter-box"],
+  "keywords": ["loose leaf tea subscription", "green tea subscription", "how to brew oolong"],
+  "competitors": ["(competitor A)", "(competitor B)"],
+  "bios": {"Founder bio, 50 words": "(written in Step 4 and pasted here verbatim)"}
+}
