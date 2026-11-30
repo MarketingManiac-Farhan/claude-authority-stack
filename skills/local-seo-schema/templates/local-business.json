@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TODO_MOST_SPECIFIC_TYPE (e.g. Plumber, Dentist, LegalService)",
+  "@id": "TODO_https://example.com/#business",
+  "name": "TODO_NAME_EXACTLY_AS_GBP",
+  "url": "TODO_https://example.com",
+  "telephone": "TODO_PHONE",
+  "image": "TODO_LOGO_OR_STOREFRONT_URL",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "TODO_STREET",
+    "addressLocality": "TODO_CITY",
+    "addressRegion": "TODO_REGION",
+    "postalCode": "TODO_POSTCODE",
+    "addressCountry": "TODO_CC"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "TODO_CONFIRM_LAT",
+    "longitude": "TODO_CONFIRM_LNG"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "TODO_09:00",
+      "closes": "TODO_17:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "TODO_CITY"
+    }
+  ],
+  "sameAs": [
+    "TODO_GBP_URL",
+    "TODO_FACEBOOK",
+    "TODO_LINKEDIN"
+  ],
+  "parentOrganization": {
+    "@id": "TODO_https://example.com/#organization"
+  }
+}

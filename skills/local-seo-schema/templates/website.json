@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "TODO_https://example.com/#website",
+  "name": "TODO_SITE_NAME",
+  "url": "TODO_https://example.com",
+  "publisher": {
+    "@id": "TODO_https://example.com/#organization"
+  }
+}

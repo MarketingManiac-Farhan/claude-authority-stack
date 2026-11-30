@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "TODO_https://example.com/#founder",
+  "name": "TODO_FULL_NAME",
+  "jobTitle": "TODO_TITLE",
+  "worksFor": {
+    "@id": "TODO_https://example.com/#organization"
+  },
+  "url": "TODO_https://example.com/about",
+  "image": "TODO_HEADSHOT_URL",
+  "sameAs": [
+    "TODO_LINKEDIN_PROFILE"
+  ]
+}

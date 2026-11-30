@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "TODO_QUESTION_VISIBLE_ON_THE_PAGE",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "TODO_ANSWER_VISIBLE_ON_THE_PAGE"
+      }
+    }
+  ]
+}

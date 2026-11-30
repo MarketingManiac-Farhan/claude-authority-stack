@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "TODO_https://example.com/#organization",
+  "name": "TODO_LEGAL_OR_BRAND_NAME",
+  "url": "TODO_https://example.com",
+  "logo": "TODO_LOGO_URL",
+  "founder": {
+    "@id": "TODO_https://example.com/#founder"
+  },
+  "sameAs": [
+    "TODO_LINKEDIN",
+    "TODO_CRUNCHBASE",
+    "TODO_INSTAGRAM"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "TODO_EMAIL"
+  }
+}

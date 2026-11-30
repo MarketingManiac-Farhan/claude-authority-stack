@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "TODO_PRODUCT",
+  "image": [
+    "TODO_IMAGE_URL"
+  ],
+  "description": "TODO_DESCRIPTION",
+  "sku": "TODO_SKU",
+  "brand": {
+    "@type": "Brand",
+    "name": "TODO_BRAND"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "TODO_PRODUCT_URL",
+    "priceCurrency": "TODO_CURRENCY",
+    "price": "TODO_PRICE",
+    "availability": "https://schema.org/InStock"
+  }
+}
