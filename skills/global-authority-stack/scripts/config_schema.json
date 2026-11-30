@@ -1,1 +1,23 @@
-placeholder, replaced by upload
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Global authority stack client config (the detection profile)",
+  "type": "object",
+  "required": ["brand", "website", "business_model", "niche", "market", "money_pages"],
+  "properties": {
+    "brand": {"type": "string"},
+    "website": {"type": "string", "format": "uri"},
+    "business_model": {"type": "string", "description": "ecommerce | saas | publisher | b2b_service | marketplace | app | personal_brand, plus a secondary model if hybrid"},
+    "niche": {"type": "string", "description": "As specific as possible: 'loose-leaf tea subscriptions', not 'ecommerce'"},
+    "market": {"type": "string", "description": "Countries or regions plus language(s)"},
+    "constraints": {"type": "string", "description": "Domain age, reviews, budget, anything that rules layers out"},
+    "differentiator": {"type": "string"},
+    "entity_anchor": {"type": "string", "description": "What the entity hangs on: a founder, a product, a place. Never a registered-agent or virtual-office address"},
+    "money_pages": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "keywords": {"type": "array", "items": {"type": "string"}},
+    "existing_entities": {"type": "array", "items": {"type": "string"}},
+    "competitors": {"type": "array", "items": {"type": "string"}},
+    "branded_serp_baseline": {"type": "string"},
+    "address_risk": {"type": "array", "items": {"type": "object", "properties": {"finding": {"type": "string"}, "source": {"type": "string"}, "meaning": {"type": "string"}, "action": {"type": "string"}}}},
+    "bios": {"type": "object", "additionalProperties": {"type": "string"}, "description": "Label -> verbatim profile copy"}
+  }
+}

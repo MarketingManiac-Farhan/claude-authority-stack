@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Researched platform directory for one client",
+  "description": "Built fresh per client from live research. Every target must have been loaded in a browser (verified_live: true). No invented DR, DA or traffic numbers: write the qualitative reason instead.",
+  "type": "object",
+  "properties": {
+    "categories": {"type": "array", "items": {"type": "object", "required": ["name", "targets"], "properties": {
+      "name": {"type": "string", "description": "e.g. Entity Directories, Review Platforms, Shopping Feeds, Communities, Syndication, Expert Source, Publications"},
+      "targets": {"type": "array", "items": {"type": "object", "required": ["site", "url", "relevance", "dofollow", "cost", "verified_live"], "properties": {
+        "site": {"type": "string"}, "url": {"type": "string"},
+        "relevance": {"type": "string", "description": "Why it fits THIS client"},
+        "dofollow": {"type": "string", "description": "yes | no | not verified"},
+        "cost": {"type": "string"}, "notes": {"type": "string", "description": "Barrier or caveat"},
+        "target_page": {"type": "string"}, "priority": {"type": "string"},
+        "verified_live": {"type": "boolean", "const": true}, "verified_on": {"type": "string", "format": "date"}}}}}}},
+    "rejected": {"type": "array", "items": {"type": "object", "required": ["site", "reason"], "properties": {"site": {"type": "string"}, "reason": {"type": "string"}, "category": {"type": "string"}}}},
+    "content_assets": {"type": "array", "items": {"type": "object", "properties": {"asset": {"type": "string"}, "type": {"type": "string"}, "target": {"type": "string"}, "notes": {"type": "string"}}}}
+  }
+}
