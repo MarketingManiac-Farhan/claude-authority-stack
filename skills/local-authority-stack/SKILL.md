@@ -5,7 +5,7 @@ description: "Runs a full local SEO / Google Business Profile authority-stacking
 
 # Local Authority Stack Builder
 
-An off-page authority engine for local businesses. It pushes a Google Business Profile up the Map Pack and local search by building NAP-consistent citations, topical content per keyword, diversified backlink layers, a Google entity stack, and an indexing pass, all tracked in one workbook.
+An off-page authority engine for local businesses. It pushes a Google Business Profile up the Map Pack and local search by building NAP-consistent citations, topical content per keyword, profile and listing links on real platforms, a Google entity stack, and an indexing pass, all tracked in one workbook.
 
 ## What this skill produces
 
