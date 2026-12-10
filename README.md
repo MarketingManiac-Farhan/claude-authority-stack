@@ -61,6 +61,13 @@ Tests: `python3 tests/test_builders.py`
 ## Examples
 [`examples/`](examples/) has two fictional clients and the trackers built from them: Harbourline Plumbing Co. (a Halifax plumber, local stack) and Fernwood Tea Co. (an online tea shop, global stack). All names, numbers and addresses there are made up.
 
+## More from the same set
+
+- [claude-design-director](https://github.com/MarketingManiac-Farhan/claude-design-director): website design direction where every choice cites a source, with offline checks for the look of AI-made sites
+- [claude-shopify-geo-skills](https://github.com/MarketingManiac-Farhan/claude-shopify-geo-skills): Shopify blog articles AI answer engines can quote
+- [claude-seo-content-skills](https://github.com/MarketingManiac-Farhan/claude-seo-content-skills): monthly SEO content strategy, writing and client reports from Search Console data
+- [claude-job-kit](https://github.com/MarketingManiac-Farhan/claude-job-kit): job posting triage and an ATS-safe CV checker
+
 ## Credits
 - The entity-signal rules (core social set, bounded posting, branded SERP mining, reviews as validation) were added after studying Jesper Nissen's ["7 steps of entity stacking SEO"](https://www.youtube.com/watch?v=yHNl0PiDce4) video. They are one practitioner's methods, not Google documentation, and the skills say so. See [NOTICE.md](NOTICE.md).
 - The schema skill draws on public entity-SEO work by Casey Keith, Koray Tuğberk Gübür and Andrew Ansley.
